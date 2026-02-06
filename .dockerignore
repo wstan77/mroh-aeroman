@@ -1,0 +1,77 @@
+# Dependencies
+**/node_modules
+**/.pnpm-store
+
+# Build artifacts
+**/dist
+**/build
+**/coverage
+
+# Cache directories
+**/.vite
+**/.cache
+**/.turbo
+
+# Git
+.gitignore
+.gitattributes
+
+# CI/CD
+.github
+.gitlab-ci.yml
+azure-pipelines*.yml
+
+# Documentation
+**/README.md
+**/docs
+**/CHANGELOG.md
+
+# Tests
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+**/__tests__
+**/__mocks__
+**/mocks
+**/tests
+TEST-*.xml
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Logs
+**/logs
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment (copy conditionally, .env base is needed for build)
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Linting and formatting
+.eslintcache
+.prettierignore
+eslint-results.sarif
+
+# Security
+dependency-check-suppressions.xml
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Misc
+.DS_Store
+*.pem
+.vite/

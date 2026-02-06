@@ -1,0 +1,42 @@
+export type Line = {
+  active: boolean;
+  activeStatus: string;
+  color: string | null;
+  createdAt: string | null;
+  createdBy: string | null;
+  hangarId: string;
+  hangarName: string;
+  hangarOrder: number;
+  id: string;
+  lastModifiedBy: string | null;
+  lineCode: string;
+  lineName: string;
+  lineOrder: number;
+  opCoId: string;
+  opCoName: string;
+  previousVersionId: string | null;
+  status: string;
+  updatedAt: string;
+};
+export interface LineSearch {
+  id: string;
+  revisionId: string;
+  hangarId: string;
+  hangarCode: string;
+  hangarName: string;
+  opCoId: string;
+  opCoName: string;
+  lineCode: string;
+  lineName: string;
+  order: number;
+  lineOrder: number;
+  hangarOrder: number;
+  active: boolean;
+  activeStatus: string;
+  color: string;
+  status: string;
+  createdAt: Date;
+  updatedAt: Date;
+  createdBy: string;
+  lastModifiedBy: string;
+}

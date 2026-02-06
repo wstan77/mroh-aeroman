@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Directories
+coverage
+node_modules
+.pnpm-store/*
+*.local
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment files
+.env
+
+# Build and Dist
+build/*
+dist/*
+
+# Vite
+.vite-node
+.vite
+
+# Storybook
+storybook-static
+
+# WSL
+.Identifier
+
+#reports
+*.sarif
+TEST-*.xml
+# IDEs and Editors
+.idea
+*.suo
+.github
+
+*override*

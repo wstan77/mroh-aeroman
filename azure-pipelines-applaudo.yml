@@ -1,0 +1,64 @@
+trigger:
+  branches:
+    include:
+      - "*/Applaudo"
+      - main
+pr:
+  branches:
+    include:
+      - "*/Applaudo"
+      - main
+
+resources:
+  repositories:
+    - repository: templates
+      type: github
+      name: Applaudo-Internal/azure-shared-pipelines
+      ref: bugfix/node-test-report
+      endpoint: Applaudo-Internal
+
+extends:
+  template: node.yaml@templates
+  parameters:
+    # ===== Project Configuration =====
+    projectName: "MROH-Frontend"
+    version: "22.x"
+    packageManager: "pnpm"
+    packageManagerVersion: "9.11.0"
+
+    # ===== Enable/Disable Stages =====
+    enableLinting: true
+    enableUnitTesting: true
+    enableSAST: true
+    enableCodeQuality: true
+    enableBuild: false # No queremos el stage de Build
+    enableContainerScan: false
+
+    # ===== Quality & Security Thresholds =====
+    coverageTarget: 10
+    failOnCVSS: 7
+    continueOnTestError: true # Unit testing debe continuar aunque falle
+    continueOnSecurityError: true # SAST debe continuar aunque falle
+
+    # ===== SAST Tool Configuration =====
+    enableDependencyCheck: true
+    enableSnyk: true
+    enableTrivy: true
+    enableWhiteSource: true
+
+    # ===== SonarQube Configuration (Self-hosted) =====
+    sonarQubeType: "onpremise"
+    sonarServiceConnection: "sonarqube"
+
+    # ===== Environment Configuration =====
+    environments:
+      - name: "Development"
+        branch: "refs/heads/dev/Applaudo"
+        enabled: true
+      - name: "Staging"
+        branch: "refs/heads/staging/Applaudo"
+        enabled: true
+      - name: "Production"
+        branch: "refs/heads/uat/Applaudo"
+        enabled: true
+

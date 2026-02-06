@@ -1,0 +1,119 @@
+import { useState } from 'react';
+import type { ForwardedRef } from 'react';
+
+import { Controller } from 'react-hook-form';
+import { LuSearch } from 'react-icons/lu';
+
+import { Select } from 'components/select';
+import { PARAMETERS } from 'constants/endpoints';
+import { useDebounce, useReactQuery } from 'hooks';
+import { withMemoization } from 'utils';
+
+import { searchQueryEnabler } from '../search-utils';
+
+import type { SelectOption, SelectProps } from 'components/select';
+import type { FieldValues, UseControllerProps } from 'react-hook-form';
+import type { ApiResponse, OpCo } from 'types';
+import type { MemoizationProps } from 'utils';
+
+type OpcoProps<T extends FieldValues> = Omit<SelectProps<OpCo>, 'options'> & {
+  controller?: UseControllerProps<T>;
+};
+
+function Component<T extends FieldValues>(props: OpcoProps<T>, ref: ForwardedRef<HTMLTextAreaElement>) {
+  const { value, controller, error: errorByProp, helper, onSelectOption, ...rest } = props;
+
+  const [search, setSearch] = useState<string>(value ?? '');
+  const [searchQuery, setSearchQuery] = useState<string>(value ?? '');
+  const [options, setOptions] = useState<SelectOption<OpCo>[]>([]);
+  const debouncedSetSearchQuery = useDebounce(setSearchQuery, 500);
+
+  const { isFetching } = useReactQuery<ApiResponse<OpCo>>({
+    url: PARAMETERS.OP_CO.FIND,
+    searchParams: {
+      matchSize: 5,
+      searchText: searchQuery,
+    },
+
+    onSuccess: (response) => {
+      if (response.data) {
+        const completeOptions = response.data.items.map((item) => ({
+          name: item.opcoName,
+          value: item.id,
+          data: item,
+        }));
+
+        setOptions(completeOptions);
+      }
+    },
+    onError: () => {
+      setOptions([]);
+    },
+    enabled: searchQueryEnabler<OpCo>({ searchQuery, options }),
+  });
+
+  const onSearchChange = (value: string) => {
+    setSearch(value);
+    setOptions([]);
+    debouncedSetSearchQuery(value);
+  };
+
+  return controller ? (
+    <Controller
+      render={({ field, fieldState }) => {
+        const { error } = fieldState;
+        const hasError = Boolean(error);
+
+        const rhfSearchChange = (value: string) => {
+          field.onChange(value);
+          onSearchChange(value);
+        };
+
+        const rhfOnSelectOption = (option: SelectOption<OpCo>) => {
+          field.onChange(option.value);
+
+          if (onSelectOption) {
+            onSelectOption(option);
+          }
+        };
+
+        return (
+          <Select
+            {...rest}
+            autoComplete
+            ref={ref}
+            value={field.value}
+            setValue={rhfSearchChange}
+            error={hasError || errorByProp}
+            helper={hasError ? error?.message : helper}
+            onSelectOption={rhfOnSelectOption}
+            loading={isFetching}
+            startAdornment={<LuSearch size={22} />}
+            options={options}
+          />
+        );
+      }}
+      {...controller}
+    />
+  ) : (
+    <Select
+      autoComplete
+      ref={ref}
+      value={search}
+      setValue={onSearchChange}
+      loading={isFetching}
+      startAdornment={<LuSearch size={22} />}
+      options={options}
+      onSelectOption={onSelectOption}
+      error={errorByProp}
+      helper={helper}
+      {...rest}
+    />
+  );
+}
+
+const Opco = withMemoization({ Component, watchedProps: ['value', 'error', 'helper'] }) as <T extends FieldValues>(
+  props: MemoizationProps<OpcoProps<T>, HTMLTextAreaElement>,
+) => JSX.Element;
+
+export default Opco;

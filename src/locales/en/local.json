@@ -1,0 +1,1669 @@
+{
+  "unknown": "Unknown",
+  "no-match": "Revision code in file must match the current revision",
+  "components": {
+    "table-not-found": {
+      "table-not-found-title": "No data found",
+      "table-not-found-description": "We couldn't find any data matching your request. Please try adjusting your search criteria or filters."
+    },
+    "modal": {
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "restricted-access-modal": {
+      "title": "Restricted Access",
+      "description": "This user does not have permission to create or modify this parameter. Please contact an authorized user or the system administrator to request any necessary changes.",
+      "button": "Go back to Parameters Section"
+    },
+    "select": {
+      "empty": "No options found",
+      "label": "Select"
+    },
+    "pattern": {
+      "empty": "No pattern found",
+      "label": "Pattern"
+    },
+    "multiselect": {
+      "hint": "{{count}} {{placeholder}} Applied"
+    },
+    "table": {
+      "pagination": {
+        "first": "Go to first page",
+        "last": "Go to last page",
+        "next": "Next page",
+        "page-info": "{{from}}-{{to}} of {{total}}",
+        "previous": "Previous page",
+        "rows-per-page": "Rows per page"
+      },
+      "texts": {
+        "no-data": "No data found"
+      }
+    },
+    "dropzone": {
+      "drop-your-files-here": "Drop your file here",
+      "drag-and-drop": "Drag & drop files",
+      "or": "or",
+      "browse": "Browse",
+      "file-processing-complete": "File processing complete",
+      "file-type-not-supported": "File type not supported",
+      "file-processing": "File processing complete. Drag and drop to replace.",
+      "loading": "Loading...",
+      "uploading": "Uploading..."
+    },
+    "upload-batch": {
+      "download-template": "Download template",
+      "upload-file": "Upload File",
+      "upload-file-description": "Only .xlsx files (up to 10MB) can be uploaded.",
+      "errors": {
+        "invalid-file-xlsx": "The file format is invalid. Please upload an XLSX file",
+        "empty-file": "The file is empty. Please upload a file with data",
+        "exceeds-max-rows": "The file exceeds the maximum number of rows allowed {{maxRows}}",
+        "exceeds-max-file-size": "File size exceeds the {{maxSize}} limit.",
+        "invalid-format": "File format is incorrect. Drag and drop to replace.",
+        "exceeds-file-size": "File size exceeds {{maxSize}}.  Drag and drop to replace.",
+        "wrong-file-structure": "File structure is incorrect. Drag and drop to replace."
+      },
+      "table": {
+        "headers": {
+          "row": "Row"
+        }
+      }
+    },
+    "delete-modal": {
+      "title": "Are you sure you want to delete it?",
+      "subtitle": "Deleting the register/s will permanently remove them, and recovery will not be possible.",
+      "confirm": "Yes, delete it",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "error-title": "Unable to delete this register!",
+      "error-subtitle": "Unable to delete this register!",
+      "retry": "Retry",
+      "register-delete-error-content": "This register is currently associated to another record",
+      "event-title": "Are you sure you want to delete these events?",
+      "event-subtitle": "Deleting the event/s will permanently remove them, and recovery will not be possible."
+    },
+    "overlap-modal": {
+      "title": "Are you sure you want to overlap event",
+      "subtitle": "Moving this event to this line will create an overlap, are you sure you want to continue?",
+      "confirm": "Continue",
+      "cancel": "Cancel"
+    }
+  },
+  "layout": {
+    "logout": {
+      "modal": {
+        "cancel": "Log out",
+        "confirm": "Stay signed in",
+        "content": "You have been inactive for a while, for your security, we will automatically sign you out.",
+        "title": "Your session is about to expire"
+      }
+    },
+    "navigation": {
+      "components": {
+        "logout": {
+          "sub-title": "Logging out will end your session. Please note that any ongoing imports or exports of reports will not be saved.",
+          "title": "Are you sure you want to log out?"
+        }
+      }
+    },
+    "session-expired": {
+      "modal": {
+        "confirm": "Go to login",
+        "content": "Your organization's policy enforces automatic sign out after a period of inactivity.",
+        "title": "You have been signed out"
+      }
+    }
+  },
+  "pages": {
+    "login": {
+      "welcome": "Welcome to the",
+      "revenue-forecast": "Revenue Forecast",
+      "system": "System!",
+      "subheader": "It takes only a few clicks to get started!",
+      "log-in-microsoft": "Login with Microsoft",
+      "all-rights-reserved": "MROH Holdings, All rights reserved"
+    },
+    "home": {
+      "my-workspace": "My workspace",
+      "create-revision": "Create revision",
+      "upload-log": "Upload Log",
+      "company-opco": "Company (OpCo's)",
+      "revision-name": "Name of revision",
+      "revision-name-header": "Revision Name",
+      "revision-code": " Revision Code",
+      "week-number": "Week Number",
+      "official-revision": "Official revision",
+      "filter-title": "Filter",
+      "clear-all": "Clear All",
+      "name-revision-placeholder": "AEM Forecast ",
+      "revision-code-placeholder": "100000",
+      "revision-week-placeholder": "Week 44",
+      "revision-official": "Official",
+      "enter-button": "Enter",
+      "type-of-revision": "Type of revision",
+      "table-header-revision-name": "Revision Name",
+      "table-header-revision-number": "Revision Number",
+      "table-header-week-number": "Week Number",
+      "table-header-date-uploaded": "Date Uploaded",
+      "table-header-last-updated": "Last Updated",
+      "table-header-created-by": "Created By",
+      "table-header-last-edited": "Last Edited",
+      "table-action-copy-revision-name": "Copy revision name",
+      "table-action-edit-revision": "Edit revision settings",
+      "table-action-delete-revision": "Delete revision",
+      "table-action-go-to-revision": "Go to revision",
+      "table-header-revision-type": "Revision Type",
+      "table-header-revision-type-of": "Type of Revision",
+      "table-header-official-revision": "Official",
+      "table-header-from-revision": "From a Revision",
+      "table-header-creation-date": "Creation Date",
+      "table-header-actions": "Actions",
+      "modals": {
+        "revision-modal": {
+          "create-revision-title": "Create Revision",
+          "edit-revision-title": "Edit revision settings",
+          "create-revision-subtitle": "Process to create a new revision",
+          "new-revision": "New Revision",
+          "edit-revision-subtitle": "Process to edit an existing revision",
+          "texts": {
+            "official-revision-description": "Checking this box will set this revision as the official one for the defined week. If one already exists, it will be replaced."
+          },
+          "fields": {
+            "labels": {
+              "opco": "OpCo",
+              "year": "Year",
+              "week": "Week Number",
+              "comment": "Comment",
+              "closure": "Closure",
+              "from-revision": "From Revision",
+              "type-of-copy": "Type of Copy",
+              "revision-creation-method": "Revision Creation Method",
+              "search-revision": "Search Revision",
+              "search-by-revision": "Search by Revision",
+              "revision-name": "Revision Name",
+              "official-revision": "Official Revision",
+              "revision-type": "Revision Type"
+            }
+          }
+        }
+      }
+    },
+    "parameters": {
+      "title": "Parameters",
+      "general-parameters": "General Parameters",
+      "revision-parameters": "Revision Parameters",
+      "type-of-revision": {
+        "search-placeholder": "Search Type of Revision",
+        "add-type-of-revision": "Add Type of Revision"
+      },
+      "home": "Home",
+      "category": "Category",
+      "hangar": "Hangar",
+      "customer": "Customer",
+      "family-fleet": "Family Fleet",
+      "fleet-type": "Fleet Type",
+      "check-type": "Check Type",
+      "airCraft": "Aircraft",
+      "aircraft-upload": "Aircraft Upload",
+      "typeOfRevision": "Type of Revision",
+      "heatmap": "Heat Map",
+      "holidays": "Holidays",
+      "flags": "Flags",
+      "block-restriction": "Block Restriction",
+      "general-parameters-id": "GeneralParameters",
+      "revision-id": "Revision {{revisionId}}",
+      "revision-parameters-id": "Revision Parameters",
+      "type-of-revision-id": "TypeOfRevision",
+      "family-fleet-id": "FamilyFleet",
+      "fleet-type-id": "FleetType",
+      "check-type-id": "CheckType",
+      "block-restriction-id": "BlockRestriction",
+      "table-header-customer-checkbox": "checkbox",
+      "table-header-customer-code-id": "code",
+      "table-header-customer-code": "Customer Code",
+      "table-header-customer-name-id": "name",
+      "table-header-customer-name": "Customer Name",
+      "table-header-color-id": "color",
+      "table-header-color": "Color",
+      "table-header-actions-id": "Actions",
+      "search-customer": "Search Customer",
+      "search-fleet-type": "Search Fleet Type",
+      "download": "Download",
+      "add-customer": "Add Customer",
+      "add-fleet-type": "Add Fleet Type",
+      "customer-created": "Customer created successfully",
+      "create-modal-title": "Customer identification and categorization",
+      "new-customer": "New Customer",
+      "edit-customer": "Edit Customer",
+      "excel-file": "Excel File",
+      "csv-file": "CSV File",
+      "updated": "Update",
+      "created": "Create",
+      "add-new": "Add new",
+      "delete": "Delete",
+      "updated-successfully": "updated successfully",
+      "was-created-successfully": "was created successfully",
+      "was-updated-successfully": "was updated successfully",
+      "failed-to-update": "Failed to update",
+      "table-header-family-fleet-name": "Family Fleet Name",
+      "table-header-family-fleet-name-id": "familyFleetName",
+      "table-header-fleet-type-name": "Fleet Type Name",
+      "table-header-fleet-type-name-id": "fleetTypeName",
+      "table-header-fleet-type": "Fleet Type",
+      "table-header-pattern": "Pattern",
+      "table-header-pattern-id": "pattern",
+      "table-header-description-id": "description",
+      "table-header-description": "Description",
+      "yes": "Yes",
+      "no": "No",
+      "family-fleet-name": "Family Fleet Name",
+      "fleet-type-deleted": "Fleet Type deleted successfully",
+      "check-type-deleted": "Check Type deleted successfully",
+      "category-type-deleted": "Category deleted successfully",
+      "retry": "Retry",
+      "yes-delete-it": "Yes, delete it",
+      "unable-to-delete": "Unable to delete this register!",
+      "delete-modal-title": "Are you sure you want to delete it?",
+      "delete-modal-error": "Deleting the register/s will permanently remove them, and recovery will not be possible.",
+      "table-header-aircraft-manufacturer": "Aircraft Manufacturer",
+      "table-header-aircraft-manufacturer-id": "aircraftManufacturer",
+      "table-header-family-fleet-type": "Family Fleet",
+      "table-header-family-fleet-type-id": "familyFleetType",
+      "table-header-body-type-id": "bodyType",
+      "table-header-body-type": "Body Type",
+      "search-family-fleet": "Search Family Fleet",
+      "add-family-fleet": "Add Family Fleet",
+      "new-family-fleet": "New Family Fleet",
+      "edit-family-fleet": "Edit Family Fleet",
+      "create-family-fleet-modal-title": "Family fleets identification and categorization",
+      "family-fleet-narrow-body": "Narrow Body",
+      "family-fleet-wide-body": "Wide Body",
+      "family-fleet-created": "Family Fleet created successfully",
+      "new-fleet-type": "New Fleet Type",
+      "edit-fleet-type": "Edit Fleet Type",
+      "fleet-type-modal-description": " Identification and categorization of Fleet Types",
+      "new-category": "New Category",
+      "edit-category": "Edit Category",
+      "category-modal-description": "Events classification based on probability occurrence",
+      "category-input-name": "Category Name",
+      "category-input-initial-probability": "Initial Probability %",
+      "category-input-end-probability": "End Probability %",
+      "aircraft": {
+        "search-placeholder": "Search Aircraft",
+        "add-aircraft": "Add Aircraft",
+        "modal": {
+          "new-aircraft-title": "New Aircraft",
+          "edit-aircraft-title": "Edit Aircraft",
+          "subtitle": "Management of aircraft (tail numbers) registers",
+          "tabs": {
+            "single": "Single register upload",
+            "multiple": "Multiple register upload"
+          },
+          "form": {
+            "tail-number": "Tail Number",
+            "ship-number": "Ship Number",
+            "fleet-type-name": "Code Fleet Type",
+            "aircraft-manufacturer-date": "Aircraft Manufacture Date"
+          },
+          "upload-modal": {
+            "title": "Your File Is Uploading",
+            "subtitle": "Check your file or its status here once the upload is completed in the Uploads Log.",
+            "buttons": {
+              "cancel": "Stay in screen",
+              "ok": "Go to Uploads Log"
+            }
+          }
+        },
+        "table": {
+          "headers": {
+            "tail-number": "Tail Number",
+            "ship-number": "Ship Number",
+            "fleet-type-name": "Fleet Type Name",
+            "aircraft-manufacturer-date": "Aircraft Manufacture Date",
+            "actions": "Actions"
+          }
+        }
+      },
+      "checkType": {
+        "create": "Create Check Type",
+        "new-check-type-title": "New Check Type",
+        "edit-check-type-title": "Edit Check Type",
+        "table": {
+          "headers": {
+            "check-type": "Check Type",
+            "description": "Description",
+            "actions": "Actions"
+          }
+        },
+        "modal": {
+          "subtitle": "Type of Work performed on an event"
+        }
+      },
+      "holiday": {
+        "holiday": "Holiday",
+        "search-placeholder": "Search Holiday",
+        "add-holidays": "Add Holidays",
+        "table": {
+          "headers": {
+            "holiday-name": "Holiday Name",
+            "date": "Date",
+            "holiday-date": "Holiday Date",
+            "customer": "Customer",
+            "daily-work": "% Daily Work Allocation",
+            "active": "Active"
+          }
+        },
+        "modal": {
+          "title": "New Holiday",
+          "title-edit": "Edit Holiday",
+          "subtitle": "Management of contractual festivities per customer"
+        }
+      },
+
+      "flags-parameter": {
+        "title": "Flags",
+        "search": "Search Flags",
+        "add": "Add Flag",
+        "table": {
+          "headers": {
+            "order": "Order",
+            "flag-name": "Flag Name",
+            "description": "Description",
+            "status": "Status",
+            "icon": "Icon"
+          }
+        },
+        "modal": {
+          "title": "New Flag",
+          "edit-title": "Edit Flag",
+          "subtitle": "New Commercial Flag",
+          "edit-subtitle": "Edit existing Commercial Flags",
+          "delete-title": "Are you sure you want to delete it?",
+          "delete-subtitle": "Deleting the register/s will permanently remove them, and recovery will not be possible.",
+          "create": "Create",
+          "updated": "Update",
+          "placeholders": {
+            "order": "Order",
+            "flag-name": "Flag Name",
+            "description": "Description",
+            "status": "Status",
+            "icon": "Icon"
+          }
+        }
+      },
+
+      "search-check-type": "Search Check Type",
+      "add-check-type": "Add Check Type",
+      "table-header-check-type-name": "Check Type Name",
+      "table-header-check-type-name-id": "checkTypeName",
+      "table-header-check-type-pattern": "Pattern",
+      "table-header-check-type-pattern-id": "pattern",
+      "table-header-check-type-additional-information": "Additional Information",
+      "table-header-check-type-additional-information-id": "additionalInformation",
+      "line": {
+        "title": "Line",
+        "search": "Search Line",
+        "add": "Add Line",
+        "table": {
+          "headers": {
+            "opco": "OpCo",
+            "hangar-name": "Hangar Name",
+            "line-code": "Line Code",
+            "line-name": "Line Name",
+            "order": "Order",
+            "active": "Active",
+            "color": "Color",
+            "actions": "Actions"
+          },
+          "modal": {
+            "title": "New Line",
+            "edit-title": "Edit Line",
+            "subtitle": "Physical position within hangars for aircraft maintenance",
+            "opco-placeholder": "OpCo",
+            "hanger-placeholder": "Hangar",
+            "line-code-placeholder": "Line Code",
+            "line-name-placeholder": "Line Name",
+            "line-placeholder": "Line",
+            "order-placeholder": "Order",
+            "active-placeholder": "Active",
+            "color-placeholder": "Color",
+            "create": "Create",
+            "confirm": "Confirm",
+            "update": "Update"
+          }
+        }
+      },
+      "event-sizing": {
+        "title": "Event Sizing",
+        "placeholder": "Search Event Sizing",
+        "create": "Add Event Sizing",
+        "hangar-name": "Hangar Name",
+        "fleet-type-name": "Fleet Type Name",
+        "size": "Size(Lines)",
+        "modal-new": "New Event Sizing",
+        "modal-edit": "Edit Event Sizing",
+        "single-upload-description": "Event size management based on OpCo’s and Hangar real space allocation",
+        "upload-template": "Event sizing template.xlsx",
+        "revision-code": "Revision Code"
+      },
+      "block-restriction-parameters": {
+        "title": "Block Restriction",
+        "edit-modal-title": "Edit Block Restriction",
+        "edit-modal-title-new": "New Block Restriction",
+        "edit-modal-title-subtitle": "Limits usage of a specific line of maintenance",
+        "search": "Search Block Restriction",
+        "add": "Add Block Restriction",
+        "delete": " was deleted successfully",
+        "table": {
+          "headers": {
+            "line": "Line",
+            "line-id": "lineName",
+            "description": "Description",
+            "description-id": "description",
+            "initial-date": "Initial Date",
+            "initial-date-id": "initialDate",
+            "end-date-id": "endDate",
+            "end-date": "End Date"
+          }
+        }
+      },
+      "table-header-category-name-id": "categoryName",
+      "table-header-category-name": "Category Name",
+      "table-header-initial probability": "Initial Probability %",
+      "table-header-initial probability-id": "initialProbability",
+      "table-header-end probability": "End Probability %",
+      "table-header-end probability-id": "endProbability",
+      "search-category": "Search Category",
+      "add-category": "Add Category",
+      "type-of-revision-deleted": "Type of revision deleted successfully",
+      "table-header-type-of-revision-name-id": "revisionName",
+      "table-header-type-of-revision-name": "Type of Revision Name",
+      "table-header-type-of-revision-description-id": "description",
+      "table-header-type-of-revision-description": "Description",
+      "type-of-revision-modal": {
+        "new-title": "New Type of Revision",
+        "edit-title": "Edit Type of Revision",
+        "subtitle": "Distinguishes the Type of Revision to work on",
+        "form": {
+          "name-placeholder": "Type Of Revision Name",
+          "description-placeholder": "Comment"
+        }
+      },
+      "search-hangar-placeholder": "Search Hangar",
+      "add-hangar": "Add Hangar",
+      "hangar-modal": {
+        "new-hangar-title": "New Hangar",
+        "edit-hangar-title": "Edit Hangar",
+        "subtitle": "Space where multiple aircraft maintenance is done"
+      },
+      "table-header-opco-name": "OpCo",
+      "table-header-opco-name-id": "opcoName",
+      "table-header-hangar-code-name": "Hangar Code",
+      "table-header-hangar-code-name-id": "hangarCode",
+      "table-header-hangar-name": "Hangar Name",
+      "table-header-hangar-name-id": "hangarName",
+      "table-header-active-name": "Active",
+      "table-header-active-id": "active",
+      "table-header-order-id": "order",
+      "table-header-order-name": "Order",
+      "table-header-overflow-name": "Overflow",
+      "table-header-overflow-id": "overflow",
+      "table-header-color-name": "Color",
+      "table-header-restricted-fleet-name": "Restricted Family Fleet",
+      "table-header-restricted-fleet-id": "familyFleetId",
+      "hangar-deleted": "Hangar deleted successfully",
+      "search-heat-map-placeholder": "Search Heat Map per Month/Year",
+      "add-heat-map": "Add Heat Map",
+      "heat-map-modal": {
+        "new-heat-map-title": "New Heat Map",
+        "edit-hangar-title": "Edit Heat Map",
+        "subtitle": "BLHs maximum capacity per month"
+      },
+      "heat-map-deleted": "Heat Map was deleted successfully",
+      "heat-map": "Heat Map",
+
+      "table-header-heat-map-month-year-name": "Month/Year",
+      "table-header-heat-map-month-year-id": "monthYear",
+      "table-header-heat-map-maximum-capacity-name": "Maximum Capacity",
+      "table-header-heat-map-maximum-capacity-id": "maximumCapacity",
+      "table-header-heat-map-company-name": "Company",
+      "table-header-heat-map-company-id": "company"
+    },
+    "revenue-options": {
+      "title": "Revenue Options",
+      "menu": {
+        "description": "Enables creation and editing of events based on OpCo's operational and financial needs",
+        "blhs-revenue-management": "BLHs Revenue Management",
+        "events-management": "Events Management",
+        "loading": "Loading revision..."
+      },
+      "sub-menu": {
+        "rates": "Rates",
+        "blhs-revenue-adjustments": "BLHs & Revenue Adjustments",
+        "labor": "Labor",
+        "engineering": "Engineering",
+        "materials": "Materials",
+        "miscellaneous": "Miscellaneous",
+        "revision-events": "Revision Events"
+      },
+      "labor": {
+        "search": "Search Labor",
+        "add": "Add Labor",
+        "labor": "Labor",
+        "delete": "deleted successfully",
+        "new-labor": "New Labor",
+        "edit-labor": "Edit Labor",
+        "modal-description": "Process to edit an existing  Labor register",
+        "search-customer": "Search by Customer code",
+        "search-check-type": "Search by Check Type",
+        "search-airCraft": "Search by Aircraft",
+        "search-line": "Search Line",
+        "additionalInformation": "Additional Information",
+        "customer-line": "Customer Line",
+        "work-order": "Work Order",
+        "checkbox": "Register associated to event",
+        "event-duration": "Event Duration",
+        "registration-date": "Registration Date",
+        "new-register": "New Register",
+        "blhs-airframe": "BLHs Airframe",
+        "blhs-airframe-money": "$ Airframe",
+        "blhs-backshop": "BLHs Backshop",
+        "blhs-backshop-money": "$ Backshop",
+        "blhs-engineering": "BLHs Engineering",
+        "blhs-engineering-money": "$ Engineering",
+        "blhs-ndt": "BLHs NDT",
+        "blhs-ndt-money": "$ NDT",
+        "blhs interiors": "BLHs Interiors",
+        "blhs interiors-money": "$ Interiors",
+        "blhs-components": "BLHs Components",
+        "blhs-components-money": "$ Components",
+        "blhs-paint": "BLHs Paint",
+        "blhs-paint-money": "$ Paint",
+        "comments": "Comments",
+        "event-information": "Event Information",
+        "event-dates": "Event Dates",
+        "headers": {
+          "customer": "Customer",
+          "customer-id": "customerName",
+          "check-type": "Check Type",
+          "check-type-id": "checkTypeName",
+          "additional-information": "Additional Information",
+          "additional-information-id": "checkTypeAdditionalInfo",
+          "aircraft": "Aircraft",
+          "aircraft-id": "aircraftTailNumber",
+          "line": "Line",
+          "line-id": "lineName",
+          "customer-line": "Customer Line",
+          "customer-line-id": "Customerline",
+          "work-order": "Work Order",
+          "work-order-id": "workOrder",
+          "date-in": "Date In",
+          "date-in-id": "dateIn",
+          "date-out": "Date Out",
+          "date-out-id": "dateOut",
+          "blhs-airframe": "BLHs Airframe",
+          "blhs-airframe-id": "bhlsAirframe",
+          "airframe": "$ Airframe",
+          "airframe-id": "airframe",
+          "blhs-backshop": "BLHs Backshop",
+          "blhs-backshop-id": "blhsBackshop"
+        }
+      },
+      "engineering": {
+        "title": "Engineering",
+        "search": "Search Engineering",
+        "add": "Add Engineering",
+        "comments": "Comments",
+        "table-header-customer-id": "customer",
+        "table-header-customer-name": "Customer",
+        "table-header-check-type-id": "checkType",
+        "table-header-check-type-name": "Check Type",
+        "table-header-additional-info-id": "additionalInfo",
+        "table-header-additional-info-name": "Additional Info",
+        "table-header-aircraft-id": "aircraft",
+        "table-header-aircraft-name": "Aircraft",
+        "table-header-line-id": "line",
+        "table-header-line-name": "Line",
+        "table-header-customer-line-id": "customerLine",
+        "table-header-customer-line-name": "Customer Line",
+        "table-header-work-order-id": "workOrder",
+        "table-header-work-order-name": "Work Order",
+        "table-header-registration-date-id": "registrationDate",
+        "table-header-registration-date-name": "Registration Date",
+        "table-header-date-in-id": "dateIn",
+        "table-header-date-in-name": "Date In",
+        "table-header-date-out-id": "dateOut",
+        "table-header-date-out-name": "Date Out",
+        "table-header-blhs-engineering-id": "blhsEngineering",
+        "table-header-blhs-engineering-name": "BLHs Engineering",
+        "table-header-engineering-id": "engineering",
+        "table-header-engineering-name": "$ Engineering",
+        "table-header-comments-id": "comments",
+        "table-header-comments-name": "Comments",
+        "modal": {
+          "new-title": "Add new Engineering",
+          "edit-title": "Edit Engineering",
+          "new-subtitle": "Process to create new Engineering register",
+          "edit-subtitle": "Process to edit Engineering register",
+          "add-new": "Add New",
+          "texts": {
+            "event-information": "Event Information",
+            "event-dates": "Event Dates",
+            "labor": "Labor"
+          },
+          "placeholders": {
+            "customer": "Search by Customer",
+            "check-type": "Search by Check Type",
+            "aircraft": "Search by Aircraft",
+            "line": "Search by Line",
+            "customer-line": "Customer Line",
+            "additional-information": "Additional Information",
+            "work-order": "Work Order",
+            "date-in": "Date In",
+            "date-out": "Date Out",
+            "blh-engineering": "BLHs Engineering",
+            "engineering": "$ Engineering",
+            "event-duration": "Event Duration",
+            "registration-date": "Registration Date",
+            "is-associated-to-event": "Register is associated to an event",
+            "comments": "Comments"
+          }
+        },
+        "notifications": {
+          "delete-successfully": "Engineering deleted successfully"
+        },
+        "schemas": {
+          "at-least-one-rubric-must-be-filled": "At least one rubric must be filled",
+          "max-integer-values": "The maximum allowed integer value is {{max}}"
+        },
+        "toolbar": {
+          "add-material": "Add Engineering"
+        }
+      },
+      "tables": {
+        "rates": {
+          "columns": {
+            "rate-level": "Rate Level",
+            "year": "Year",
+            "customer": "Customer",
+            "fleet-type": "Fleet Type",
+            "check-type": "Check Type",
+            "airframe-rate": "$ Airframe Rate",
+            "backshop-rate": "$ Backshop Rate",
+            "engineering-rate": "$ Engineering Rate",
+            "interior-rate": "$ Interior Rate",
+            "ndt-rate": "$ NDT Rate",
+            "components-rate": "$ Components Rate",
+            "paint-rate": "$ Paint Rate",
+            "comments": "Comments"
+          },
+          "placeholders": {
+            "search-rates": "Search Rates"
+          },
+          "buttons": {
+            "add-rate": "Add Rate"
+          },
+          "modals": {
+            "create-edit": {
+              "add-new-rate-title": "Add new Rate",
+              "edit-rate-title": "Edit Rate",
+              "edit-rate-subtitle": "Process to edit existing Rate register",
+              "add-new-rate-subtitle": "Process to create new Rate register",
+              "add-new": "Add New",
+              "texts": {
+                "rate-configuration": "Rate configuration",
+                "rates": "Rates"
+              },
+              "fields": {
+                "placeholders": {
+                  "level": "Level",
+                  "year": "Year",
+                  "search-customer": "Search Customer",
+                  "search-fleet-type": "Search Fleet Type",
+                  "search-check-type": "Search Check Type",
+                  "opco": "OpCo"
+                },
+                "options": {
+                  "level-1": "Level 1 (Year, OpCo, Customer)",
+                  "level-2": "Level 2 (Year, OpCo, Customer, Fleet Type)",
+                  "level-3": "Level 3 (Year, OpCo, Customer, Check Type)"
+                }
+              }
+            },
+            "notifications": {
+              "delete-successfully": "Rate deleted successfully"
+            }
+          }
+        },
+        "material": {
+          "columns": {
+            "customer": "Customer",
+            "check-type": "Check Type",
+            "comment": "Comment",
+            "additional-info": "Additional Info",
+            "aircraft": "Aircraft",
+            "line": "Line",
+            "customer-line": "Customer Line",
+            "work-order": "Work Order",
+            "date-in": "Date In",
+            "date-out": "Date Out",
+            "airframe-blh": "BLHs Airframe",
+            "airframe-value": "$ Airframe Mat",
+            "backshop-blh": "BLHs Backshop",
+            "backshop-value": "$ Backshop Mat",
+            "components-blh": "BLHs Components",
+            "components-value": "$ Components Mat",
+            "actions": "Actions",
+            "registration-date": "Registration Date"
+          },
+          "modals": {
+            "create-edit": {
+              "title-create": "Add new Material",
+              "title-edit": "Edit Material",
+              "sub-title-create": "Process to create a new Material register",
+              "sub-title-edit": "Process to edit existing Material register",
+              "texts": {
+                "event-information": "Event Information",
+                "event-dates": "Event Dates",
+                "labor": "Labor"
+              },
+              "placeholders": {
+                "customer": "Search by Customer",
+                "check-type": "Search by Check Type",
+                "aircraft": "Search by Aircraft",
+                "line": "Search by Line",
+                "customer-line": "Customer Line",
+                "additional-information": "Additional Information",
+                "work-order": "Work Order",
+                "date-in": "Date In",
+                "date-out": "Date Out",
+                "blh-engineering": "BLHs Engineering",
+                "engineering": "Engineering",
+                "event-duration": "Event Duration",
+                "registration-date": "Registration Date",
+                "blh-airframe": "BLHs Airframe",
+                "blh-backshop": "BLHs Backshop",
+                "blh-components": "BLHs Components",
+                "airframe-material": "$ Airframe Material",
+                "backshop-material": "$ Backshop Material",
+                "material-components": "$ Material Components",
+                "is-associated-to-event": "Register is associated to an event",
+                "comments": "Comments"
+              },
+              "buttons": {
+                "add-new": "Add New",
+                "update": "Update"
+              }
+            }
+          },
+          "placeholders": {
+            "search-material": "Search Material"
+          },
+          "notifications": {
+            "delete-successfully": "Material deleted successfully"
+          },
+          "schemas": {
+            "at-least-one-rubric-must-be-filled": "At least one rubric must be filled",
+            "max-integer-values": "The maximum allowed integer value is {{max}}"
+          },
+          "toolbar": {
+            "add-material": "Add Material"
+          }
+        },
+        "labor": {
+          "toolbar": {
+            "add-labor": "Add Labor"
+          },
+          "columns": {
+            "customer": "Customer",
+            "check-type": "Check Type",
+            "comment": "Comment",
+            "additional-info": "Additional Info",
+            "aircraft": "Aircraft",
+            "line": "Line",
+            "customer-line": "Customer Line",
+            "work-order": "Work Order",
+            "date-in": "Date In",
+            "date-out": "Date Out",
+            "airframe-blh": "BLHs Airframe",
+            "airframe-value": "$ Airframe",
+            "backshop-blh": "BLHs Backshop",
+            "backshop-value": "$ Backshop",
+            "engineering-blh": "BLHs Engineering",
+            "engineering-value": "$ Engineering",
+            "ndt-blh": "BLHs NDT",
+            "ndt-value": "$ NDT",
+            "interiors-blh": "BLHs Interiors",
+            "interiors-value": "$ Interiors",
+            "components-blh": "BLHs Components",
+            "components-value": "$ Components",
+            "paint-blh": "BLHs Paint",
+            "paint-value": "$ Paint",
+            "actions": "Actions",
+            "registration-date": "Registration Date"
+          },
+          "modals": {
+            "create-edit": {
+              "title-create": "Add new Labor",
+              "title-edit": "Edit Labor",
+              "sub-title-create": "Process to create a new Labor register",
+              "sub-title-edit": "Process to edit existing Labor register",
+              "texts": {
+                "event-information": "Event Information",
+                "event-dates": "Event Dates",
+                "labor": "Labor"
+              },
+              "placeholders": {
+                "customer": "Search by Customer",
+                "check-type": "Search by Check Type",
+                "aircraft": "Search by Aircraft",
+                "line": "Search by Line",
+                "customer-line": "Customer Line",
+                "additional-information": "Additional Information",
+                "work-order": "Work Order",
+                "date-in": "Date In",
+                "date-out": "Date Out",
+                "blh-airframe": "BLHs Airframe",
+                "blh-backshop": "BLHs Backshop",
+                "blh-engineering": "BLHs Engineering",
+                "blh-ndt": "BLHs NDT",
+                "blh-interiors": "BLHs Interiors",
+                "blh-components": "BLHs Components",
+                "blh-paint": "BLHs Paint",
+                "airframe-cost": "$ Airframe ",
+                "backshop-cost": "$ Backshop ",
+                "engineering-cost": "$ Engineering",
+                "ndt-cost": "$ NDT",
+                "interiors-cost": "$ Interiors",
+                "components-cost": "$ Components",
+                "paint-cost": "$ Paint",
+                "engineering": "Engineering",
+                "event-duration": "Event Duration",
+                "registration-date": "Registration Date",
+                "is-associated-to-event": "Register is associated to an event",
+                "comments": "Comments"
+              },
+              "buttons": {
+                "add-new": "Add New",
+                "update": "Update"
+              }
+            }
+          },
+          "notifications": {
+            "delete-successfully": "Labor deleted successfully"
+          }
+        },
+        "miscellaneous": {
+          "columns": {
+            "customer": "Customer",
+            "check-type": "Check Type",
+            "comment": "Comment",
+            "additional-info": "Additional Info",
+            "aircraft": "Aircraft",
+            "line": "Line",
+            "customer-line": "Customer Line",
+            "work-order": "Work Order",
+            "date-in": "Date In",
+            "date-out": "Date Out",
+            "airframe-blh": "BLHs Airframe",
+            "airframe-value": "$ Airframe",
+            "miscellaneous": "$ Miscellaneous",
+            "actions": "Actions",
+            "registration-date": "Registration Date"
+          },
+          "modals": {
+            "create-edit": {
+              "title-create": "Add new Miscellaneous",
+              "title-edit": "Edit Miscellaneous",
+
+              "sub-title-create": "Process to create a new Miscellaneous register",
+              "sub-title-edit": "Process to edit existing Miscellaneous register",
+              "texts": {
+                "event-information": "Event Information",
+                "event-dates": "Event Dates",
+                "labor": "Labor"
+              },
+              "placeholders": {
+                "customer": "Search by Customer",
+                "check-type": "Search by Check Type",
+                "aircraft": "Search by Aircraft",
+                "line": "Search by Line",
+                "customer-line": "Customer Line",
+                "additional-information": "Additional Information",
+                "work-order": "Work Order",
+                "date-in": "Date In",
+                "date-out": "Date Out",
+                "airframe-blh": "BLHs Airframe",
+                "airframe-value": "$ Airframe Miscellaneous",
+                "miscellaneous": "$ Miscellaneous",
+                "event-duration": "Event Duration",
+                "registration-date": "Registration Date",
+                "is-associated-to-event": "Register is associated to an event",
+                "comments": "Comments"
+              },
+              "buttons": {
+                "add-new": "Add New",
+                "update": "Update"
+              }
+            }
+          },
+          "placeholders": {
+            "search-miscellaneous": "Search Miscellaneous"
+          },
+          "notifications": {
+            "delete-successfully": "Miscellaneous deleted successfully"
+          },
+          "schemas": {
+            "at-least-one-rubric-must-be-filled": "At least one rubric must be filled",
+            "max-integer-values": "The maximum allowed integer value is {{max}}"
+          },
+          "toolbar": {
+            "add-miscellaneous": "Add Miscellaneous"
+          }
+        }
+      },
+      "revision-events": {
+        "table": {
+          "headers": {
+            "customer-line-id": "customerLine",
+            "customer-line": "Customer Line",
+            "customer-code-id": "customerCode",
+            "customer-code": "Customer Code",
+            "check-type-id": "checkType",
+            "check-type": "Check Type",
+            "additional-information-id": "additionalInformation",
+            "additional-information": "Additional Information",
+            "ship-number-id": "shipNumber",
+            "ship-number": "Ship Number",
+            "tail-number-id": "tailNumber",
+            "tail-number": "Tail Number",
+            "date-in-id": "dateIn",
+            "date-in": "Date In",
+            "date-out-id": "dateOut",
+            "date-out": "Date Out",
+            "tat-id": "tat",
+            "tat": "TAT",
+            "work-order-id": "workOrder",
+            "work-order": "Work Order",
+            "category-id": "category",
+            "category": "Category",
+            "blhs-airframe-id": "blhsAirframe",
+            "blhs-airframe": "BLHs Airframe",
+            "airframe-cost-id": "airframeAmount",
+            "airframe-cost": "$ Airframe",
+            "blhs-backshop-id": "blhsBackshop",
+            "blhs-backshop": "BLHs Backshop",
+            "backshop-cost-id": "backshopAmount",
+            "backshop-cost": "$ Backshop",
+            "blhs-engineering-id": "blhsEngineering",
+            "blhs-engineering": "BLHs Engineering",
+            "engineering-cost-id": "engineeringAmount",
+            "engineering-cost": "$ Engineering",
+            "blhs-interior-id": "blhsInterior",
+            "blhs-interior": "BLHs Interior",
+            "interior-cost-id": "interiorAmount",
+            "interior-cost": "$ Interior",
+            "blhs-ndt-id": "blhsNdt",
+            "blhs-ndt": "BLHs NDT",
+            "ndt-cost-id": "ndtAmount",
+            "ndt-cost": "$ NDT",
+            "blhs-components-id": "blhsComponents",
+            "blhs-components": "BLHs Components",
+            "components-cost-id": "componentsAmount",
+            "components-cost": "$ Components",
+            "blhs-paint-id": "blhsPaint",
+            "blhs-paint": "BLHs Paint",
+            "paint-cost-id": "paintAmount",
+            "paint-cost": "$ Paint",
+            "total-revenue-id": "totalRevenue",
+            "total-revenue": "$ Total Revenue",
+            "airframe-material-id": "airframeMaterial",
+            "airframe-material": "$ Airframe Material",
+            "airframe-material-rate-id": "airframeMaterialRate",
+            "airframe-material-rate": "Airframe Material Rate",
+            "backshop-material-id": "backshopMaterial",
+            "backshop-material": "$ Backshop Material",
+            "backshop-material-rate-id": "backshopMaterialRate",
+            "backshop-material-rate": "Backshop Material Rate",
+            "components-material-id": "componentsMaterial",
+            "components-material": "$ Components Material",
+            "component-material-rate-id": "componentMaterialRate",
+            "component-material-rate": "Component Material Rate",
+            "total-material-id": "totalMaterial",
+            "total-material": "$ Total Material",
+            "miscellaneous-id": "miscellaneous",
+            "miscellaneous": "$ Miscellaneous",
+            "miscellaneous-rate-id": "miscellaneousRate",
+            "miscellaneous-rate": "Miscellaneous Rate",
+            "be-id": "be",
+            "be": "BE"
+          }
+        },
+        "placeholders": {
+          "filter-by-date": "Filter by date",
+          "search-events": "Search Events"
+        },
+        "buttons": {
+          "add-or-update-event": "Add/Update Events",
+          "new-events-template": "NewEvents_template.xlsx",
+          "update-events-template": "UpdateEvents_template.xlsx"
+        },
+        "modals": {
+          "create-or-update-events": {
+            "tabs": {
+              "add-new-events": "Add New Events",
+              "update-events": "Update Events"
+            }
+          }
+        }
+      },
+      "blhs-revenue-adjustments": {
+        "modals": {
+          "create-adjustment": {
+            "title": "New Adjustment",
+            "subtitle": "Adjust events information based on work status",
+            "tabs": {
+              "by-file": "Adjust by File",
+              "by-percentage": "Adjust by Percentage"
+            },
+            "buttons": {
+              "template": "Adjustment template.xlsx"
+            }
+          }
+        },
+        "buttons": {
+          "add-adjustment": "Add Adjustment"
+        },
+        "fields": {
+          "placeholders": {
+            "search-adjustment": "Search Adjustment"
+          }
+        },
+        "table": {
+          "headers": {
+            "typeof-adjustment-id": "typeOfAdjustment",
+            "typeof-adjustment": "Type of Adjustment",
+            "year-id": "year",
+            "year": "Year",
+            "month-id": "month",
+            "month": "Month",
+            "customer-code-id": "customerCode",
+            "customer-code": "Customer Code",
+            "tail-number-id": "tailNumber",
+            "tail-number": "Tail Number",
+            "aircraft-number": "Aircraft Number",
+            "check-type-id": "checkType",
+            "check-type": "Check Type",
+            "blhs-airframe-id": "blhsAirframe",
+            "blhs-airframe": "BLHs Airframe",
+            "airframe-cost-id": "airframeCost",
+            "airframe-cost": "$ Airframe",
+            "blhs-interiors-id": "blhsInteriors",
+            "blhs-interiors": "BLHs Interiors",
+            "interiors-cost-id": "interiorsCost",
+            "interiors-cost": "$ Interiors",
+            "blhs-engineering-id": "blhsEngineering",
+            "blhs-engineering": "BLHs Engineering",
+            "engineering-cost-id": "engineeringCost",
+            "engineering-cost": "$ Engineering",
+            "airframe-material-cost-id": "airframeMaterialCost",
+            "airframe-material-cost": "$ Airframe Material",
+            "miscellaneous-cost-id": "miscellaneousCost",
+            "miscellaneous-cost": "$ Miscellaneous",
+            "blhs-ndt-id": "blhsNDT",
+            "blhs-ndt": "BLHs NDT",
+            "ndt-cost-id": "ndtCost",
+            "ndt-cost": "$ NDT",
+            "blhs-backshop-id": "blhsBackshop",
+            "blhs-backshop": "BLHs Backshop",
+            "backshop-cost-id": "backshopCost",
+            "backshop-cost": "$ Backshop",
+            "backshop-material-cost-id": "backshopMaterialCost",
+            "backshop-material-cost": "$ Backshop Material",
+            "blhs-components-id": "blhsComponents",
+            "blhs-components": "BLHs Components",
+            "components-cost-id": "componentsCost",
+            "components-cost": "$ Components",
+            "components-material-cost-id": "componentsMaterialCost",
+            "components-material-cost": "$ Components Material",
+            "blhs-paint-id": "blhsPaint",
+            "blhs-paint": "BLHs Paint",
+            "paint-cost-id": "paintCost",
+            "paint-cost": "$ Paint"
+          }
+        }
+      }
+    },
+    "uploads-logs": {
+      "title": "Notifications & Alerts log",
+      "reports": "Reports",
+      "uploads": "Upload",
+      "sync": "Sync",
+      "sync-subtitle": "{{success}} events synced successfully, {{error}} error",
+      "filters": {
+        "all": "All",
+        "failed": "Failed",
+        "successful": "Successful",
+        "Progress": "Progress"
+      },
+      "rows": {
+        "texts": {
+          "error-line": "Error line: {{line}}: {{message}}",
+          "success-line": "{{total}} records created successfully"
+        }
+      }
+    },
+    "dynamic-view": {
+      "components": {
+        "summary-modal": {
+          "title": "BLHs Total Summary Table",
+          "sub-title": "This table contains records with linear and non-linear distribution",
+          "footer": "This information is confidential. Its contents may also be protected by privilege, and all rights to privilege are expressly claimed and not waived. If you have received this message by error, please contact us immediately and destroy it. If this message is not intended for you, any reading, distribution, copying or disclosure of this message is strictly prohibited.",
+          "tabs": {
+            "blh-without-overflow": {
+              "title": "BLHs without Overflow"
+            },
+            "blh-with-overflow": {
+              "title": "BLHs with Overflow"
+            }
+          },
+
+          "table": {
+            "rows": {
+              "blhs": "BLHs",
+              "airframe": "Airframe",
+              "backshop": "BackShop",
+              "components": "Components",
+              "subtotal-airframe-backshop": "Subtotal Airf. + BackS.",
+              "maximum-capacity-blhs": "Maximum Capacity (BLHs)",
+              "heat-map": "Heat Map",
+              "engineering": "Engineering",
+              "interior": "Interior",
+              "ndt": "NDT",
+              "paint": "Paint",
+              "total-blhs": "Total BLHs",
+              "budget": "Budget",
+              "budget-var": "Var. Budget",
+              "blhs-day-airframe-backshop": "BLHs/day Airf. + BackS."
+            }
+          }
+        }
+      },
+      "common": {
+        "events-selected": "{{count}} events selected",
+        "edit": "Edit",
+        "copy": "Copy",
+        "delete": "Delete",
+        "paste": "Paste",
+        "bulk-selection-error": "You can only bulk events belonging to the same customer.",
+        "total-paste": "Paste ({{count}}) ",
+        "bulk-create": "{{count}} Events were created successfully.",
+        "bulk-create-updated": "{{count}} Events were updated successfully.",
+        "bulk-failed": "{{count}} Events weren’t created, try again.",
+        "bulk-failed-updated": "{{count}} Events weren’t updated, try again.",
+        "single-create": "{{count}} Event was created successfully.",
+        "single-updated": "{{count}} Event was edited successfully.",
+        "single-failed": "{{count}} Event wasn’t created, try again.",
+        "single-updated-failed": "{{count}} Event wasn’t edited, try again.",
+        "overflow-warning": "This action overflows the Hangar, please try again",
+        "overflow-warning-drop": "The event exceeds available space in this hangar line. Please choose a higher position",
+        "overlap-warning": "Moving these events to this line will create overlaps with existing events. Are you sure you want to continue?"
+      },
+      "block-restriction": {
+        "delete-confirmation": "Are you sure you want to delete this block restriction?"
+      },
+      "create-event": {
+        "event": "Event",
+        "created": "was created successfully.",
+        "updated": "was updated successfully."
+      },
+      "sync": {
+        "title": "Are you sure you want sync this events?",
+        "subtitle": "{{title}} orders sync will update event/s information. Are you sure you want to continue?",
+        "continue": "Continue",
+        "sync-start": "Synchronization Started",
+        "sync-subtitle": "You can view the detailed result of this process in the <strong>HMS Logs</strong> under the <strong>Sync tab.</strong>",
+        "view-logs": "View Logs",
+        "close": "Close"
+      },
+      "delete-event": {
+        "title": "Are you sure you want to delete this event?",
+        "message": "This change supports undo/redo for the last 5 actions.",
+        "delete-limit": "Deletion limit exceeded. You can delete up to 1,000 events at once. Deselect some and try again."
+      },
+      "title": "Dynamic View",
+      "title-hms": "HMS Dynamic",
+      "floating-button": {
+        "options": {
+          "add-new-block-restriction": "Add New Block Restriction",
+          "add-new-revision-event": "Add New Event"
+        }
+      },
+      "multiple-edit": {
+        "title": "Multiple Edit of Events",
+        "subtitle": "A total of {{number}}  records have been selected. These records can be edited as required.",
+        "category-name": "Category Name",
+        "customer": "Customer",
+        "check-type": "Check Type",
+        "additional-information": "Additional Information",
+        "line": "Line",
+        "tat": "TAT",
+        "customer Line": "Customer Line",
+        "edit-events": "Edit Events",
+        "form-error": "Please fill at least one field to proceed with the update.",
+        "check": "Apply pattern for selected events"
+      },
+      "event-information-modal": {
+        "event-information": "Event Information",
+        "change-log": "Change Log History",
+        "copy": "Copy",
+        "edit": "Edit",
+        "dates": "Dates",
+        "date-in": "Date In:",
+        "date-out": "Date Out:",
+        "tat": "TAT:",
+        "holidays": "Holidays:",
+        "customer": "Customer:",
+        "customer-code": "Customer Code:",
+        "check-type": "Check Type:",
+        "additional-information": "Additional Information:",
+        "fleet-type": "Fleet Type:",
+        "tail-number": "Tail Number:",
+        "aircraft-number": "Aircraft Number:",
+        "ship-number": "Ship Number:",
+        "line": "Line:",
+        "customer-line": "Customer Line:",
+        "work-order": "Work Order:",
+        "flags": "Flags",
+        "commercial-flags": "Commercial Flags:",
+        "operational-flags": "Operational Flags:",
+        "financial-flags": "Financial Flags:",
+        "comments": "Comments:",
+        "event-segmentation": "Event Segmentation",
+        "segment": "Segment:",
+        "blhs-and-rates": "BLHs & Rates",
+        "blhs": "BLHs",
+        "airframe": "Airframe:",
+        "backshop": "Backshop:",
+        "engineering": "Engineering:",
+        "interior": "Interior:",
+        "ndt": "NDT:",
+        "components": "Components:",
+        "paint": "Paint:",
+        "total-blhs": "Total BLHs:",
+        "rates": "Rates",
+        "airframe-rate": "Airframe Rate:",
+        "backshop-rate": "Backshop Rate:",
+        "engineering-rate": "Engineering Rate:",
+        "interior-rate": "Interior Rate:",
+        "ndt-rate": "NDT Rate:",
+        "components-rate": "Components Rate:",
+        "paint-rate": "Paint Rate:",
+        "airframe-mat-rate": "Airframe Mat. Rate:",
+        "backshop-mat-rate": "Backshop Mat. Rate:",
+        "component-mat-rate": "Component Mat. Rate:",
+        "miscellaneous-rate": "Miscellaneous Rate:",
+        "date": "Date",
+        "field-change": "Field Change",
+        "edited-by": "Edited By"
+      },
+      "quick-actions": {
+        "title": "Quick Actions",
+        "buttons": {
+          "tooltips": {
+            "undo": "Undo the last action.",
+            "redo": "Redo the last undone action.",
+            "full-screen": "Expand view to full width.",
+            "reset-full-screen": "Exit full screen mode"
+          }
+        }
+      },
+      "explore-section": {
+        "title": "Explore",
+        "filters": "Filters",
+        "filters-applied": "Filters applied",
+        "clear-all": "Clear All",
+        "filters-options": {
+          "customer": "Customer",
+          "category": "Category",
+          "fleet-type": "Fleet Type",
+          "check-type": "Check Type"
+        },
+        "search-aircraft": "Search Aircraft"
+      },
+      "add-new-event-title": "Add new Event",
+      "edit-event-title": "Edit Event",
+      "add-new-event-subtitle": "New event added to the revision",
+      "create-modal": {
+        "errors": {
+          "seg-father-date-in": "Segmentation must end on or before parent event end date",
+          "seg-duration": "Segmentation duration must not exceed parent event’s end date ",
+          "required": "this field is required"
+        },
+        "sections-titles": {
+          "dates": "Dates",
+          "event-information": "Event Information",
+          "blhs-and-rates": "BLHs & Rates",
+          "flags": "Flags",
+          "event-segmentation": "Event Segmentation",
+          "segmentation-block-title": "Segmentation {{number}}",
+          "blhs": "BLHs",
+          "rates": "Rates"
+        },
+        "buttons": {
+          "add-segment": "Add Segment"
+        },
+        "fields": {
+          "placeholders": {
+            "date-in": "Date In",
+            "date-out": "Date Out",
+            "holidays": "Holidays",
+            "tat": "TAT",
+            "search-by-customer": "Search by Customer",
+            "search-by-check-type": "Search by Check Type",
+            "search-by-tail-number": "Search by Tail Number",
+            "search-by-line": "Search by Line",
+            "search-by-category": "Search by Category",
+            "event-pattern": "Event Pattern",
+            "additional-information": "Additional Information",
+            "work-order": "Work Order",
+            "customer-line": "Customer Line",
+            "billing-efficiency": "Billing Efficiency %",
+            "commercial": "Commercial",
+            "operational": "Operational",
+            "comments": "Comments",
+            "airframe": "Airframe",
+            "airframe-rate": "Airframe Rate",
+            "backshop": "Backshop",
+            "backshop-rate": "Backshop Rate",
+            "engineering": "Engineering",
+            "engineering-rate": "Engineering Rate",
+            "interior": "Interior",
+            "interior-rate": "Interior Rate",
+            "ndt": "NDT",
+            "ndt-rate": "NDT Rate",
+            "components": "Components",
+            "components-rate": "Components Rate",
+            "paint": "Paint",
+            "paint-rate": "Paint Rate",
+            "total-blhs": "Total BLHs",
+            "airframe-material-rate": "Airframe Material Rate",
+            "backshop-material-rate": "Backshop Material Rate",
+            "component-material-rate": "Component Material Rate",
+            "miscellaneous-rate": "Miscellaneous Rate"
+          },
+          "labels": {
+            "pin-event": "Pin Event",
+            "hide-event-in-the-hms-report": "Hide event in the HMS Report"
+          }
+        }
+      },
+      "closure-modal": {
+        "title": "HMS Dynamic Settings",
+        "subtitle": "Configure baseline and closure for the HMS Dynamic View",
+        "heading": "Closure",
+        "text1": "Closure restricts the editing or movement of any event in the Dynamic View section, prior to a date set by the Revenue Forecast Administrator. This date serves as the point from which no modifications can be made to past events, ensuring integrity of historical data.",
+        "text2": "If the closure date is set to January 1, 2025, events with Date Out before this date cannot be edited or moved. Events from this date onward remain editable.",
+        "example": "Example:",
+        "fields": {
+          "date": {
+            "placeholder": "Date"
+          }
+        },
+        "buttons": {
+          "cancel": "Cancel",
+          "save": "Save"
+        }
+      },
+      "events-synchronization": {
+        "event-synchronization": "Events Synchronization",
+        "error-sync": "Error Syncing  Registers",
+        "sync-title": "Sync by time period",
+        "show-results": "Showing {{total}} results",
+        "search": "Search",
+        "sync": "Sync",
+        "flags": "Flags",
+        "linear-distribution": "Non Linear Distribution",
+        "Type-of-flag": "Type of flag",
+        "operational": "Operational",
+        "financial": "Financial",
+        "planning": "Planning",
+        "commercial": "Commercial",
+        "not-search": "No search for events made yet",
+        "loading": "Looking for results...",
+        "not-found": "No eligible events found for the selected date range.",
+        "table": {
+          "status": "Status",
+          "work-order": "Work Order",
+          "work-order-status": "Work Order Status",
+          "work-order-id": "Work Order ID",
+          "customer": "Customer",
+          "check-type": "Check Type",
+          "fleet-type": "Fleet Type",
+          "tail-number": "Tail Number",
+          "date-in": "Date In",
+          "date-out": "Date Out",
+          "flag-type": "Flag Type",
+          "flag": "Flag",
+          "additional-information": "Add. Info."
+        }
+      }
+    },
+    "reports": {
+      "validation": {
+        "distribution": "Please select a distribution type",
+        "version": "Please select an HMS Version.",
+        "overflow": "Please select an Overflow Hangar option."
+      },
+      "hms": {
+        "version": {
+          "title": "HMS Version",
+          "withSummary": "With BLHs Summary",
+          "withoutSummary": "Without BLHs Summary",
+          "blackout": "Blackout"
+        },
+        "overflow": {
+          "text": "Overflow",
+          "enabled": "Enabled",
+          "disabled": "Disabled"
+        }
+      },
+      "title": "Reports",
+      "description": "Manage and view reports",
+      "placeholder": {
+        "revision": "AEM forecast week 2019"
+      },
+      "type-of-report": {
+        "revenue-database": "BLHs & Revenue Database",
+        "forecast-report": "BLHs & Forecast Report",
+        "hms-report": "HMS Report",
+        "duplicate-report": "Duplicate Report"
+      },
+      "nav-label": {
+        "revenue-database": "BLH & Revenue",
+        "forecast-report": "Forecast",
+        "hms-report": "HMS Report"
+      },
+      "cards": {
+        "dates": "Dates",
+        "time-frame": "Time Frame",
+        "disabled": "Disabled",
+        "yearly-breakdown": "Yearly Breakdown",
+        "monthly-breakdown": "Monthly/Yearly Breakdown",
+        "rates": "Rates",
+        "enabled": "Enabled",
+        "distribution": "Distribution",
+        "linear": "Linear",
+        "linear-value": "LINEAR",
+        "non-linear": "Non Linear/Linear",
+        "non-linear-value": "NON_LINEAR",
+        "clear-fields": "Clear Fields",
+        "generate-report": "Generate Report",
+        "select-all": "Select all",
+        "financial": "Financial",
+        "operational": "Operational",
+        "commercial": "Commercial",
+        "flags": "Flags",
+        "report-started": "Report Generation Started",
+        "blhs-labor-parameters": "BLHs & Labor Parameters",
+        "blhs": "BLHs",
+        "labor-revenue": "Labor Revenue",
+        "material-miscellaneous": "Material & Miscellaneous",
+        "summary": "Summary",
+        "report-description": "<strong>NOTE:</strong> Once completed, you can download the report in the <strong> HMS Logs</strong> under the <strong> Reports tab.</strong>",
+        "close": "Close",
+        "view-report": "View Report Logs",
+        "note": "Note: Shows linear distribution for non-synced events and non-linear distribution for synced events."
+      }
+    }
+  },
+  "schemas": {
+    "errors": {
+      "required": "This field is required",
+      "invalid-number": "Invalid number",
+      "invalid-hex-code": "Invalid hex code",
+      "invalid-date": "Invalid date",
+      "invalid-date-range": "A start and end date is required",
+      "max-characters": "Maximum {{max}} characters",
+      "not-zero": "This field cannot be zero",
+      "not-negative": "This field cannot be a negative number",
+      "initial-less-than-end": "Initial probability must be less than end probability",
+      "end-greater-than-initial": "End probability must be greater than initial probability",
+      "values-not-equal": "Values must be different",
+      "interger": "Value must be a whole number",
+      "min-value": "Minimum value is {{min}}",
+      "max-value": "Maximum value is {{max}}",
+      "max-integer": "The maximum number of whole digits allowed is {{max}}",
+      "max-decimal": "The maximum number of decimal places allowed is {{max}}",
+      "value-must-be-a-number": "Value must be a whole number",
+      "value-must-be-greater-or-equal-than": "Value must be greater or equal to {{min}}",
+      "value-must-be-less-or-equal-than": "Value must be less or equal to {{max}}",
+      "end-date-greater": "End date must be greater than initial date",
+      "extra-white-spaces": "Extra white spaces are no allowed",
+      "no-spaces-allowed": "No spaces allowed",
+      "first-letter-uppercase": "First letter must be uppercase",
+      "max-integer-values": "The maximum allowed integer value is {{max}}",
+      "at-least-one-rate-must-have-a-value": "At least one rate must have a value",
+      "must-be-uppercase": "All characters must be uppercase",
+      "invalid-range-number": "The value must be a number between {{min}} and {{max}}",
+      "invalid-decimal-part": "The decimal part must be {{min}} or {{max}}",
+      "invalid-uuid": "The text does not match the UUID format",
+      "first-capital-letter": "The first letter must be uppercase",
+      "future-date": "Dates beyond the current date are not allowed",
+      "revision-code-mismatch": "This code does not match the selected revision code",
+      "should-be-numeric": "This value must be in numeric format",
+      "revision-code-limit": "The code must have {{max}} digits",
+      "at-least-one-parameter": "At least one parameter must be selected"
+    }
+  },
+  "providers": {
+    "msal-browser": {
+      "no-active-account": "No active account found. Please sign in."
+    }
+  },
+  "placeholders": {
+    "filter-by-date": "Filter by Date"
+  },
+  "title": "MROH Revenue Forecast System",
+  "utils": {
+    "parse-jwt": {
+      "invalid-header": "The provided string is not a valid JWT header.",
+      "invalid-jwt": "The provided string is not a valid JWT.",
+      "invalid-payload": "The provided string is not a valid JWT payload."
+    },
+    "notification": {
+      "success": "Info copied to clipboard",
+      "record-already-exists": "The record already exists"
+    },
+    "common": {
+      "download": "Download",
+      "create": "Create",
+      "register-created-successfully": "Register created successfully",
+      "registers-created-successfully": "Registers created successfully",
+      "was-created": "was created successfully",
+      "was-updated": "was updated successfully",
+      "register-updated-successfully": "Register updated successfully",
+      "register-deleted-successfully": "Register was deleted successfully",
+
+      "register-x-was-deleted-successfully": "Register {{name}} was deleted successfully",
+      "successful-operation": "{{type}}: successful operation",
+
+      "deselect-all": "Deselect all",
+      "select-all": "Select all",
+      "view": "View",
+      "delete": "Delete",
+      "update": "Update",
+      "edit": "Edit"
+    },
+    "placeholders": {
+      "customer": "Customer",
+      "holiday-name": "Holiday Name",
+      "active": "Active",
+      "select-dates": "Select dates"
+    }
+  },
+  "texts": {
+    "yes": "Yes",
+    "no": "No",
+    "register": "Register",
+    "registers": "{{count}} registers",
+    "new-register": "New Register",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "yes-delete": "Yes, delete it",
+    "delete-modal-title": "Are you sure you want to delete it?",
+    "delete-modal-content": "Deleting the register/s will permanently remove them, and recovery will not be possible.",
+    "delete-event-content": "Deleting this event will permanently remove it and recovery will not be possible.",
+    "not-applicable": "N/A",
+    "revision-official-replace-it": "Setting this revision as official will replace it. Continue?",
+    "revision-official-replace-it-title": "There is already an official revision for Week {{week}}, {{year}}",
+    "modals": {
+      "register-already-exists": {
+        "title": "Register already exists",
+        "sub-title": "Should the register be replaced with a new version?",
+        "content": "This action will replace the existing register and the changes cannot be undone.",
+        "buttons": {
+          "ok": "Replace"
+        }
+      }
+    },
+    "notifications": {
+      "closure": "Closure date set to {{date}}",
+      "created-successfully": "{{type}}:<br/><strong>{{name}}</strong> was created successfully",
+      "deleted-successfully": "{{type}}:<br/><strong>{{name}}</strong> was deleted successfully",
+      "updated-successfully": "{{type}}:<br/><strong>{{name}}</strong> was updated successfully",
+      "failed-to-edit": "{{type}}:<br/><strong>{{name}}</strong> failed to be updated",
+      "failed-to-edit-duplicate": "{{type}}:<br/><strong>{{name}}</strong> failed to be updated, Current {{type}} already exists",
+      "failed-to-edit-duplicate-order": "{{type}}:<br/><strong>#{{name}}</strong> failed to be updated, Current {{type}} already exists",
+      "failed-to-delete": "{{type}}:<br/><strong>{{name}}</strong> failed to be deleted",
+      "failed-to-create": "{{type}}:<br/><strong>{{name}}</strong> failed to be created",
+      "failed-to-create-duplicate": "{{type}}:<br/><strong>{{name}}</strong> failed to be created, Current {{type}} already exists",
+      "failed-to-create-duplicate-order": "{{type}}:<br/><strong>#{{name}}</strong> failed to be created, Current {{type}} already exists",
+      "failed-to-create-restricted-fleet-type": "{{type}}:<br/>Failed to be created. {{fleetType}} is restricted for {{hangarName}}",
+      "failed-to-update-restricted-fleet-type": "{{type}}:<br/>Failed to be updated. {{fleetType}} is restricted for {{hangarName}}",
+      "registers-were-created": "{{type}}:<br/><strong>{{name}}</strong> were created successfully",
+      "register-deleted": "{{type}}:<br/><strong>{{name}}</strong> deleted successfully",
+      "error-occurred": "An error occurred, please try again later",
+      "cannot-create-block-restriction": "Cannot create block restriction:<br/> Events already exist on this line during this period.",
+      "official-revision-cannot_be_deleted": "{{type}}: {{name}} is an official revision and cannot be deleted.",
+      "data-integrity-violation": "{{type}}: Data integrity constraint violation occurred when creating: {{name}}",
+      "something-went-wrong": "Something went wrong, please try again later",
+      "prevent-deletion-failed-to-delete-title": "Unable to delete this register",
+      "prevent-update-failed-to-delete-title": "Unable to edit this register",
+      "prevent-deletion-failed-to-delete-description": "This {{parameter}} cannot be deleted because it is associated with: {{module}}",
+      "prevent-update-failed-to-delete-description": "This register cannot be edited because it is currently associated with {{module}}",
+      "already-exists-failed-title": "Already exists",
+      "already-exists-failed-description": "A {{parameter}} with this name already exists within the selected Revision",
+      "bulk-delete": "Event: {{total}} events were deleted successfully.",
+      "bulk-delete-failed": "Event: {{total}} events failed to be deleted.",
+      "revision-failed": "We couldn’t update the revision, please try again.",
+      "block-edit": "Edit is disabled before {{date}}",
+      "bulk-delete-adjustments": "{{total}} adjustments were deleted successfully.",
+      "delete-adjustment": "Adjustment deleted successfully.",
+      "single-delete-adjustment": "Adjustment deleted successfully.",
+      "single-not-delete-adjustment": "Delete not allowed: only the latest adjustment for this event can be deleted",
+      "multiple-not-delete-adjustment": "Delete not allowed for {{notDeletedCount}}  adjustments: only the latest adjustment for this events can be deleted.",
+      "multiple-delete-adjustment": "{{deletedCount}}  adjustments were removed successfully."
+    }
+  }
+}

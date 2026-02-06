@@ -1,0 +1,14 @@
+services:
+  app:
+    container_name: mroh-rfs-frontend
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - MSAL_CLIENT_ID=${MSAL_CLIENT_ID}
+        - MSAL_AUTHORITY_TENANT_ID=${MSAL_AUTHORITY_TENANT_ID}
+        - MSAL_AUTHORITY_POLICY=${MSAL_AUTHORITY_POLICY}
+        - PUBLIC_URL=${PUBLIC_URL}
+        - API_PROXY_PASS=${API_PROXY_PASS}
+    ports:
+      - '80:80'
